@@ -1,0 +1,11 @@
+{
+  "name": "anpha",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Anpha - weekly price list vs cost & Chemist Warehouse checker",
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0",
+    "cheerio": "^1.2.0"
+  }
+}
